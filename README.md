@@ -69,7 +69,7 @@ torrentbotx/
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/astralwaveorg/torrentbotx.git
+git clone https://github.com/barogram/torrentbotx.git
 cd torrentbotx
 ```
 
